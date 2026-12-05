@@ -1,0 +1,17 @@
+XXX			SPECIFY A BINARY VALUE FROM 000 TO 111 TO CONTROL THE LEDS
+all_led_blink		BLINKS ALL LEDS
+all_led_off		TURNS OFF ALL LEDS
+all_led_on		TURNS ON ALL LEDS
+all_led_toggle		TOGGLES ALL LEDS
+green_led_blink		BLINKS THE GREEN LED
+green_led_off		TURNS OFF THE GREEN LED
+green_led_on		TURNS ON THE GREEN LED
+green_led_toggle	TOGGLES THE GREEN LED
+red_led_blink		BLINKS THE RED LED
+red_led_off		TURNS OFF THE RED LED
+red_led_on		TURNS ON THE RED LED
+red_led_toggle		TOGGLES THE RED LED
+yellow_led_blink	BLINKS THE YELLOW LED
+yellow_led_off		TURNS OFF THE YELLOW LED
+yellow_led_on		TURNS ON THE YELLOW LED
+yellow_led_toggle	TOGGLES THE YELLOW LED
