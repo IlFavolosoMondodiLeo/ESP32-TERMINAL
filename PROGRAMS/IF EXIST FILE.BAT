@@ -1,0 +1,35 @@
+@ ECHO OFF
+
+SET TITLE=UTF-8
+SET COLOR=0B
+SET DELAY=0
+SET FILE=C:\TEMP\TEST.TXT
+
+TITLE ESP32 TERMINAL - %TITLE%
+COLOR %COLOR%
+CHCP 65001 > NUL
+CLS
+
+: LOOP
+
+CLS
+
+IF EXIST "%FILE%" ( 
+
+	ECHO %FILE%
+
+	CALL TX.BAT /Q green_led_on
+	CALL TX.BAT /Q red_led_off
+
+) ELSE (
+
+	ECHO FILE NOT FOUND
+
+	CALL TX.BAT /Q green_led_off
+	CALL TX.BAT /Q red_led_on
+
+)
+
+CALL TX.BAT /Q delay %DELAY%
+
+GOTO LOOP
