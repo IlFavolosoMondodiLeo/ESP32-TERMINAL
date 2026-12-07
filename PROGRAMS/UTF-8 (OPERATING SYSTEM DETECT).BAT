@@ -4,7 +4,7 @@ SET OS=UNKNOWN
 VER | FIND "Microsoft Windows [Versione 10.0.19045.7846]" > NUL && SET "OS=Windows_10" > NUL
 VER | FIND "Microsoft Windows [Versione 10.0.26200.9974]" > NUL && SET "OS=Windows_11" > NUL
 
-SET TITLE=UTF-8
+SET TITLE=UTF-8 (OPERATING SYSTEM DETECT)
 SET COLOR=0B
 SET DELAY=1000
 
