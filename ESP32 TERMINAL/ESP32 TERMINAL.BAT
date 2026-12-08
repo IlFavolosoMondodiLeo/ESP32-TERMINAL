@@ -193,6 +193,7 @@ REM INSTALLATION > CLEANUP PROCESS
 REM --------------------------------------------------
 
 IF EXIST ..\README.md DEL ..\README.md
+IF EXIST ..\README.it.md DEL ..\README.it.md
 
 REM --------------------------------------------------
 REM SERIAL PORT CONFIGURATION
